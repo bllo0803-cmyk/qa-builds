@@ -1,0 +1,13 @@
+{
+  "project": "project2027_04",
+  "kind": "web",
+  "mode": "release",
+  "buildId": "20261223-174119",
+  "builtAt": "2026-12-23T08:41:22.005Z",
+  "host": "choisgui-MacBookPro",
+  "toolVersion": "0.2.0",
+  "godotVersion": "4.7.2",
+  "sourceFingerprint": "808d468df35f",
+  "sourceFiles": 300,
+  "changedSinceLastBuild": 11
+}
